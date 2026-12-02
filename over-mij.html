@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Over mij — Cain Vildaer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- VOORTGANGSLIJN BOVENAAN -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ELITE ACHTERGRONDANIMATIE -->
+  <div class="bg-stage" aria-hidden="true">
+    <div class="bg-columns"></div>
+    <div class="bg-silk bg-silk-1"></div>
+    <div class="bg-silk bg-silk-2"></div>
+    <div class="bg-precision-ring"></div>
+    <div class="bg-watermark">OVER MIJ</div>
+  </div>
+
+  <div class="page-wrapper">
+    <header>
+      <div class="container">
+        <nav>
+          <a href="index.html" class="logo">Cain Vildaer.</a>
+          <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="over-mij.html" class="active">Over mij</a>
+            <a href="profiel.html">Mijn profiel</a>
+            <a href="index.html#contact" class="btn btn-primary btn-sm">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="page-header">
+        <span class="badge">Over mij — Lot, België</span>
+        <h1>Wie ik ben</h1>
+        <p>Korte kennismaking met mijn studie, stage, werkervaring en interesses.</p>
+      </div>
+
+      <!-- PERSOONLIJK VERHAAL -->
+      <section style="padding-top: 0;">
+        <div class="grid-2" style="align-items: center;">
+          <div class="reveal">
+            <div class="photo-placeholder" style="aspect-ratio: 4 / 3;">[Tweede foto — optioneel]</div>
+          </div>
+          <div class="reveal">
+            <h2 class="section-title" style="margin-bottom: 16px;">Hallo, ik ben Cain Vildaer.</h2>
+            <p style="color: var(--muted); margin-bottom: 16px;">
+              Ik ben 20 jaar, woon in Lot en zit in het afstudeerjaar van het Graduaat Marketing en Communicatiesupport aan de Erasmushogeschool Brussel. Mijn interesse ligt bij digitale media, contentcreatie en fotografie. Momenteel loop ik stage bij Adecco in een klein marketingteam waar mijn taken breed verdeeld zijn.
+            </p>
+            <p style="color: var(--muted); margin-bottom: 24px;">
+              Naast mijn studies heb ik al meerdere jaren ervaring in de horeca. Van 2020 tot 2024 werkte ik als zaalmedewerker bij Restaurant Elya. Sinds 2024 werk ik als barmedewerker en zaalmedewerker bij Veloursbar in duo, en in café ’t Klein Stadhuis sta ik meestal zelfstandig in voor zowel de zaal als de bar.
+            </p>
+            <div class="btn-group">
+              <a href="profiel.html" class="btn btn-primary">Bekijk mijn profiel →</a>
+              <a href="index.html#projecten" class="btn btn-secondary">Naar projecten</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HOBBY'S & INTERESSES -->
+      <section>
+        <div class="section-header reveal">
+          <div>
+            <h2 class="section-title">Hobby’s & Interesses</h2>
+            <p class="section-subtitle">Waar ik in mijn vrije tijd mee bezig ben.</p>
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="card reveal">
+            <div class="card-body">
+              <span class="tag">01</span>
+              <h3>Sport</h3>
+              <p style="margin-bottom: 0;">Fitness en hardlopen.</p>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-body">
+              <span class="tag">02</span>
+              <h3>Technologie & IT</h3>
+              <p style="margin-bottom: 0;">Interesse in hardware, software en digitale tools.</p>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <div class="card-body">
+              <span class="tag">03</span>
+              <h3>Fotografie & Videobewerking</h3>
+              <p style="margin-bottom: 0;">Beelden vastleggen met aandacht voor belichting en compositie, en nabewerking in Canva en CapCut.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h4>Cain Vildaer</h4>
+            <p style="color: var(--muted); font-size: 0.9rem; max-width: 300px;">
+              Graduaat Marketing & Communicatiesupport — Erasmushogeschool Brussel.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h4>Navigatie</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="over-mij.html">Over mij</a></li>
+              <li><a href="profiel.html">Mijn profiel</a></li>
+              <li><a href="index.html#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact & Links</h4>
+            <ul>
+              <li><a href="mailto:Cain.vildaer@gmail.com">Cain.vildaer@gmail.com</a></li>
+              <li><a href="tel:+32477910219">+32 477 91 02 19</a></li>
+              <li><a href="https://www.linkedin.com/in/cainvildaer/" target="_blank" rel="noopener">LinkedIn ↗</a></li>
+              <li><a href="cv.pdf" target="_blank">Download CV (PDF) ↗</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© 2026 Cain Vildaer</span>
+          <span>Lot, België</span>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const silk1 = document.querySelector('.bg-silk-1');
+    const silk2 = document.querySelector('.bg-silk-2');
+    const ring = document.querySelector('.bg-precision-ring');
+    const watermark = document.querySelector('.bg-watermark');
+    const progressBar = document.getElementById('scrollProgress');
+
+    let currentScroll = window.scrollY;
+    let targetScroll = window.scrollY;
+
+    window.addEventListener('scroll', () => {
+      targetScroll = window.scrollY;
+
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      if (progressBar && maxScroll > 0) {
+        progressBar.style.width = `${(targetScroll / maxScroll) * 100}%`;
+      }
+    }, { passive: true });
+
+    function animateBackground() {
+      currentScroll += (targetScroll - currentScroll) * 0.08;
+
+      if (silk1) silk1.style.transform = `translate3d(${currentScroll * -0.1}px, ${currentScroll * 0.22}px, 0)`;
+      if (silk2) silk2.style.transform = `translate3d(${currentScroll * 0.12}px, ${currentScroll * -0.18}px, 0)`;
+      if (ring) ring.style.transform = `translate3d(0, ${currentScroll * 0.16}px, 0) rotate(${currentScroll * 0.12}deg)`;
+      if (watermark) watermark.style.transform = `translate3d(${currentScroll * -0.35}px, ${currentScroll * 0.08}px, 0)`;
+
+      requestAnimationFrame(animateBackground);
+    }
+    animateBackground();
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    document.querySelectorAll('a[href]').forEach((link) => {
+      link.addEventListener('click', (e) => {
+        const href = link.getAttribute('href');
+        if (
+          !href ||
+          href === '#' ||
+          link.target === '_blank' ||
+          href.startsWith('mailto:') ||
+          href.startsWith('tel:') ||
+          e.metaKey || e.ctrlKey || e.shiftKey || e.altKey
+        ) {
+          return;
+        }
+
+        if (href.startsWith('#')) {
+          const targetEl = document.querySelector(href);
+          if (targetEl) {
+            e.preventDefault();
+            targetEl.scrollIntoView({ behavior: 'smooth' });
+            targetEl.classList.remove('section-pulse');
+            void targetEl.offsetWidth;
+            targetEl.classList.add('section-pulse');
+          }
+          return;
+        }
+
+        e.preventDefault();
+        document.body.classList.add('page-leaving');
+        setTimeout(() => {
+          window.location.href = href;
+        }, 280);
+      });
+    });
+
+    window.addEventListener('pageshow', (e) => {
+      if (e.persisted) {
+        document.body.classList.remove('page-leaving');
+      }
+    });
+  </script>
+</body>
+</html>
