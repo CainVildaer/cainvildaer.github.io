@@ -2,12 +2,12 @@
 
 :root {
   --bg: #f6f6f4;
-  --surface: rgba(255, 255, 255, 0.86);
+  --surface: rgba(255, 255, 255, 0.84);
   --surface-solid: #ffffff;
   --ink: #0a0a0a;
   --muted: #5c5c5c;
-  --border: rgba(10, 10, 10, 0.09);
-  --border-strong: rgba(10, 10, 10, 0.24);
+  --border: rgba(10, 10, 10, 0.1);
+  --border-strong: rgba(10, 10, 10, 0.26);
   --tag-bg: rgba(10, 10, 10, 0.05);
   --radius: 16px;
 }
@@ -32,7 +32,6 @@ body {
   position: relative;
 }
 
-/* --- VOORTGANGSLIJN BOVENAAN BIJ SCROLLEN --- */
 .scroll-progress {
   position: fixed;
   top: 0;
@@ -44,24 +43,22 @@ body {
   transition: width 0.08s linear;
 }
 
-/* --- ELITE ACHTERGRONDANIMATIE BIJ SCROLLEN --- */
 .bg-stage {
   position: fixed;
   inset: 0;
   z-index: -1;
   pointer-events: none;
   overflow: hidden;
-  background: radial-gradient(circle at 50% 0%, #ffffff 0%, #f6f6f4 60%, #ededeb 100%);
+  background: radial-gradient(circle at 50% 0%, #ffffff 0%, #f3f3f1 58%, #e6e6e3 100%);
 }
 
-/* Subtiele architecturale verticale rasterlijnen */
 .bg-columns {
   position: absolute;
   inset: 0;
   max-width: 1120px;
   margin: 0 auto;
-  border-left: 1px solid rgba(10, 10, 10, 0.035);
-  border-right: 1px solid rgba(10, 10, 10, 0.035);
+  border-left: 1px solid rgba(10, 10, 10, 0.075);
+  border-right: 1px solid rgba(10, 10, 10, 0.075);
 }
 
 .bg-columns::before,
@@ -71,7 +68,7 @@ body {
   top: 0;
   bottom: 0;
   width: 1px;
-  background: rgba(10, 10, 10, 0.03);
+  background: rgba(10, 10, 10, 0.06);
 }
 
 .bg-columns::before {
@@ -82,31 +79,29 @@ body {
   left: 66.66%;
 }
 
-/* Zachte monochrome lichtvlakken */
 .bg-silk {
   position: absolute;
   border-radius: 50%;
-  filter: blur(85px);
+  filter: blur(72px);
   will-change: transform;
 }
 
 .bg-silk-1 {
-  width: 560px;
-  height: 560px;
-  top: -120px;
-  right: -80px;
-  background: radial-gradient(circle, rgba(10, 10, 10, 0.065) 0%, transparent 70%);
+  width: 580px;
+  height: 580px;
+  top: -110px;
+  right: -70px;
+  background: radial-gradient(circle, rgba(10, 10, 10, 0.13) 0%, transparent 70%);
 }
 
 .bg-silk-2 {
-  width: 500px;
-  height: 500px;
-  bottom: -140px;
-  left: -100px;
-  background: radial-gradient(circle, rgba(120, 118, 112, 0.08) 0%, transparent 70%);
+  width: 520px;
+  height: 520px;
+  bottom: -130px;
+  left: -90px;
+  background: radial-gradient(circle, rgba(90, 88, 84, 0.14) 0%, transparent 70%);
 }
 
-/* Fijne roterende precisiering */
 .bg-precision-ring {
   position: absolute;
   width: 540px;
@@ -114,7 +109,7 @@ body {
   top: 10%;
   right: 4%;
   border-radius: 50%;
-  border: 1px solid rgba(10, 10, 10, 0.065);
+  border: 1.5px solid rgba(10, 10, 10, 0.15);
   will-change: transform;
 }
 
@@ -123,37 +118,35 @@ body {
   position: absolute;
   inset: 44px;
   border-radius: 50%;
-  border: 1px dashed rgba(10, 10, 10, 0.06);
+  border: 1px dashed rgba(10, 10, 10, 0.14);
 }
 
 .bg-precision-ring::after {
   content: "";
   position: absolute;
-  top: -3px;
+  top: -4px;
   left: 50%;
-  width: 6px;
-  height: 6px;
+  width: 8px;
+  height: 8px;
   border-radius: 50%;
-  background: rgba(10, 10, 10, 0.35);
+  background: rgba(10, 10, 10, 0.65);
 }
 
-/* Kinetisch watermerk op de achtergrond */
 .bg-watermark {
   position: absolute;
-  top: 38%;
-  left: -4%;
+  top: 36%;
+  left: -2%;
   font-size: clamp(11rem, 24vw, 22rem);
   font-weight: 700;
   letter-spacing: -0.06em;
   line-height: 1;
-  color: transparent;
-  -webkit-text-stroke: 1px rgba(10, 10, 10, 0.045);
+  color: rgba(10, 10, 10, 0.025);
+  -webkit-text-stroke: 1.5px rgba(10, 10, 10, 0.11);
   user-select: none;
   white-space: nowrap;
   will-change: transform;
 }
 
-/* --- PAGINA ZOOM-TRANSITIE --- */
 .page-wrapper {
   animation: pageZoomEnter 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
   transform-origin: center top;
@@ -186,7 +179,6 @@ body.page-leaving .page-wrapper {
   100% { transform: scale(1); }
 }
 
-/* --- SCROLL-REVEAL --- */
 .reveal {
   opacity: 0;
   transform: translateY(22px);
@@ -210,7 +202,6 @@ a {
   padding: 0 28px;
 }
 
-/* --- NAVIGATIE --- */
 header {
   position: sticky;
   top: 0;
@@ -275,7 +266,6 @@ nav {
   background: var(--ink);
 }
 
-/* --- KNOPPEN --- */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -326,7 +316,6 @@ nav {
   border-color: var(--ink);
 }
 
-/* --- HERO --- */
 .hero {
   padding: 88px 0 72px;
   display: grid;
@@ -391,7 +380,6 @@ nav {
   box-shadow: 0 30px 60px rgba(10, 10, 10, 0.11);
 }
 
-/* --- SECTIES & KAARTEN --- */
 section {
   padding: 68px 0;
 }
@@ -464,7 +452,6 @@ section {
   flex-direction: column;
 }
 
-/* Subtiele lichtglans over de kaart bij hover */
 .card::before {
   content: "";
   position: absolute;
@@ -509,6 +496,24 @@ section {
   transform: scale(1.03);
 }
 
+.card-video-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  padding: 10px;
+  background: #efefed;
+  border-bottom: 1px solid var(--border);
+}
+
+.card-video-grid video {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+  border-radius: 10px;
+  background: #0a0a0a;
+  display: block;
+}
+
 .card-body {
   padding: 26px;
   flex-grow: 1;
@@ -537,7 +542,6 @@ section {
   margin-bottom: 12px;
 }
 
-/* Extra details die openklappen bij hover */
 .card-extra {
   max-height: 0;
   opacity: 0;
@@ -587,7 +591,6 @@ section {
   text-decoration: underline;
 }
 
-/* --- PROFIEL TIJDLIJN & SKILLS --- */
 .timeline {
   border-left: 1.5px solid var(--border-strong);
   padding-left: 24px;
@@ -660,7 +663,6 @@ section {
   background: rgba(10, 10, 10, 0.08);
 }
 
-/* --- CALLOUT BANNER --- */
 .banner {
   background: var(--surface);
   backdrop-filter: blur(14px);
@@ -693,7 +695,6 @@ section {
   font-size: 0.96rem;
 }
 
-/* --- FOOTER --- */
 footer {
   background: var(--surface-solid);
   border-top: 1px solid var(--border);

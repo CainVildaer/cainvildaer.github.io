@@ -8,10 +8,8 @@
 </head>
 <body>
 
-  <!-- VOORTGANGSLIJN BOVENAAN -->
   <div class="scroll-progress" id="scrollProgress"></div>
 
-  <!-- ELITE ACHTERGRONDANIMATIE -->
   <div class="bg-stage" aria-hidden="true">
     <div class="bg-columns"></div>
     <div class="bg-silk bg-silk-1"></div>
@@ -36,7 +34,6 @@
     </header>
 
     <main class="container">
-      <!-- HERO -->
       <section class="hero">
         <div>
           <span class="badge">Eindejaarsstudent Marketing & Communicatie</span>
@@ -54,7 +51,6 @@
         </div>
       </section>
 
-      <!-- PROJECTEN -->
       <section id="projecten">
         <div class="section-header reveal">
           <div>
@@ -63,8 +59,7 @@
           </div>
         </div>
 
-        <div class="grid-3">
-          <!-- PROJECT 1: LOCKED IN BXL -->
+        <div class="grid-2">
           <article class="card reveal">
             <img src="lockedin.jpg" alt="Locked in BXL" class="card-thumb">
             <div class="card-body">
@@ -81,43 +76,24 @@
             </div>
           </article>
 
-          <!-- PROJECT 2 (TEMPLATE) -->
           <article class="card reveal">
-            <div class="card-thumb">[Afbeelding Project 2]</div>
-            <div class="card-body">
-              <span class="tag">[Categorie 2]</span>
-              <h3>[Titel Project 2]</h3>
-              <p>[Korte uitleg over het project.]</p>
-              <div class="card-extra">
-                <span class="extra-label">[Extra informatie]</span>
-                <p class="extra-text">[Aanvullende details worden later toegevoegd.]</p>
-              </div>
-              <div class="card-links">
-                <a href="#">[Link ↗]</a>
-              </div>
+            <div class="card-video-grid">
+              <video src="video1.mp4" controls playsinline preload="metadata"></video>
+              <video src="video2.mp4" controls playsinline preload="metadata"></video>
             </div>
-          </article>
-
-          <!-- PROJECT 3 (TEMPLATE) -->
-          <article class="card reveal">
-            <div class="card-thumb">[Afbeelding Project 3]</div>
             <div class="card-body">
-              <span class="tag">[Categorie 3]</span>
-              <h3>[Titel Project 3]</h3>
-              <p>[Korte uitleg over het project.]</p>
+              <span class="tag">Content creatie</span>
+              <h3>Video-opdrachten</h3>
+              <p>Twee video-opdrachten uitgewerkt met focus op beeld, montage en contentcreatie.</p>
               <div class="card-extra">
-                <span class="extra-label">[Extra informatie]</span>
-                <p class="extra-text">[Aanvullende details worden later toegevoegd.]</p>
-              </div>
-              <div class="card-links">
-                <a href="#">[Link ↗]</a>
+                <span class="extra-label">Details</span>
+                <p class="extra-text">Klik op een video om deze rechtstreeks te bekijken of op volledig scherm te openen.</p>
               </div>
             </div>
           </article>
         </div>
       </section>
 
-      <!-- DOORVERWIJZING NAAR OVER MIJ & PROFIEL -->
       <section>
         <div class="banner reveal">
           <div>
@@ -131,7 +107,6 @@
         </div>
       </section>
 
-      <!-- CONTACT -->
       <section id="contact">
         <div class="banner reveal">
           <div>
@@ -184,7 +159,6 @@
   </div>
 
   <script>
-    // 1. Vloeiende achtergrondanimatie bij omlaag en omhoog scrollen
     const silk1 = document.querySelector('.bg-silk-1');
     const silk2 = document.querySelector('.bg-silk-2');
     const ring = document.querySelector('.bg-precision-ring');
@@ -206,16 +180,15 @@
     function animateBackground() {
       currentScroll += (targetScroll - currentScroll) * 0.08;
 
-      if (silk1) silk1.style.transform = `translate3d(${currentScroll * -0.1}px, ${currentScroll * 0.22}px, 0)`;
-      if (silk2) silk2.style.transform = `translate3d(${currentScroll * 0.12}px, ${currentScroll * -0.18}px, 0)`;
-      if (ring) ring.style.transform = `translate3d(0, ${currentScroll * 0.16}px, 0) rotate(${currentScroll * 0.12}deg)`;
-      if (watermark) watermark.style.transform = `translate3d(${currentScroll * -0.35}px, ${currentScroll * 0.08}px, 0)`;
+      if (silk1) silk1.style.transform = `translate3d(${currentScroll * -0.14}px, ${currentScroll * 0.28}px, 0)`;
+      if (silk2) silk2.style.transform = `translate3d(${currentScroll * 0.16}px, ${currentScroll * -0.24}px, 0)`;
+      if (ring) ring.style.transform = `translate3d(0, ${currentScroll * 0.2}px, 0) rotate(${currentScroll * 0.18}deg)`;
+      if (watermark) watermark.style.transform = `translate3d(${currentScroll * -0.45}px, ${currentScroll * 0.1}px, 0)`;
 
       requestAnimationFrame(animateBackground);
     }
     animateBackground();
 
-    // 2. Scroll-reveal voor secties en kaarten
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
@@ -226,7 +199,6 @@
 
     document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
 
-    // 3. Zoom-transitie bij klikken op hyperlinks
     document.querySelectorAll('a[href]').forEach((link) => {
       link.addEventListener('click', (e) => {
         const href = link.getAttribute('href');

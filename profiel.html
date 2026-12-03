@@ -8,10 +8,8 @@
 </head>
 <body>
 
-  <!-- VOORTGANGSLIJN BOVENAAN -->
   <div class="scroll-progress" id="scrollProgress"></div>
 
-  <!-- ELITE ACHTERGRONDANIMATIE -->
   <div class="bg-stage" aria-hidden="true">
     <div class="bg-columns"></div>
     <div class="bg-silk bg-silk-1"></div>
@@ -45,10 +43,8 @@
         <a href="cv.pdf" target="_blank" class="btn btn-primary">Download CV (PDF) ↗</a>
       </div>
 
-      <!-- ERVARING & OPLEIDING -->
       <section style="padding-top: 0;">
         <div class="grid-2">
-          <!-- KOLOM 1: ERVARING -->
           <div class="card reveal">
             <div class="card-body">
               <span class="tag">Ervaring</span>
@@ -82,7 +78,6 @@
             </div>
           </div>
 
-          <!-- KOLOM 2: OPLEIDING -->
           <div class="card reveal">
             <div class="card-body">
               <span class="tag">Studies</span>
@@ -100,7 +95,6 @@
         </div>
       </section>
 
-      <!-- VAARDIGHEDEN & TALEN -->
       <section>
         <div class="section-header reveal">
           <div>
@@ -151,7 +145,6 @@
         </div>
       </section>
 
-      <!-- DOORVERWIJZING ONDERAAN -->
       <section>
         <div class="banner reveal">
           <div>
@@ -224,10 +217,10 @@
     function animateBackground() {
       currentScroll += (targetScroll - currentScroll) * 0.08;
 
-      if (silk1) silk1.style.transform = `translate3d(${currentScroll * -0.1}px, ${currentScroll * 0.22}px, 0)`;
-      if (silk2) silk2.style.transform = `translate3d(${currentScroll * 0.12}px, ${currentScroll * -0.18}px, 0)`;
-      if (ring) ring.style.transform = `translate3d(0, ${currentScroll * 0.16}px, 0) rotate(${currentScroll * 0.12}deg)`;
-      if (watermark) watermark.style.transform = `translate3d(${currentScroll * -0.35}px, ${currentScroll * 0.08}px, 0)`;
+      if (silk1) silk1.style.transform = `translate3d(${currentScroll * -0.14}px, ${currentScroll * 0.28}px, 0)`;
+      if (silk2) silk2.style.transform = `translate3d(${currentScroll * 0.16}px, ${currentScroll * -0.24}px, 0)`;
+      if (ring) ring.style.transform = `translate3d(0, ${currentScroll * 0.2}px, 0) rotate(${currentScroll * 0.18}deg)`;
+      if (watermark) watermark.style.transform = `translate3d(${currentScroll * -0.45}px, ${currentScroll * 0.1}px, 0)`;
 
       requestAnimationFrame(animateBackground);
     }
